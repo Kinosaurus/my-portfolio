@@ -111,12 +111,17 @@ a {
   font-weight: 650;
 }
 
+
 .projects-dropdown {
   position: relative;
 }
 
 .projects-dropdown summary {
   list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 9px;
 }
 
 .projects-dropdown summary::-webkit-details-marker {
@@ -124,7 +129,17 @@ a {
 }
 
 .dropdown-arrow {
-  font-size: 15px;
+  width: 7px;
+  height: 7px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg) translateY(-2px);
+  transition: transform 0.25s ease;
+  display: inline-block;
+}
+
+.projects-dropdown[open] .dropdown-arrow {
+  transform: rotate(225deg) translateY(-2px);
 }
 
 .dropdown-menu {
@@ -138,6 +153,7 @@ a {
   border: 1px solid var(--line);
   border-radius: 12px;
   box-shadow: 0 14px 35px rgb(20 30 20 / 9%);
+  z-index: 100;
 }
 
 .dropdown-menu a {
@@ -145,6 +161,8 @@ a {
   color: #555d56;
   border-radius: 7px;
   font-size: 13px;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
 .dropdown-menu a:hover {

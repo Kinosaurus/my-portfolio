@@ -43,7 +43,7 @@ export function createNavigation(activePage = 'home') {
 
           <details class="projects-dropdown">
             <summary class="nav-link ${isProjectPage ? 'active' : ''}">
-              Projects <span class="dropdown-arrow">⌄</span>
+              Projects <span class="dropdown-arrow"></span>
             </summary>
 
             <div class="dropdown-menu">
