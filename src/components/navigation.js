@@ -31,7 +31,7 @@ export function createNavigation(activePage = 'home') {
 
         <a class="brand" href="${links.home}">
           <span class="brand-mark">V.</span>
-          <span class="brand-name">Your Name</span>
+          <span class="brand-name">Kinson</span>
         </a>
 
         <div class="nav-links">
