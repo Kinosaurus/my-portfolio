@@ -1,4 +1,9 @@
 
+import {
+  pdfViewer,
+  downloadButton,
+} from '../components/media-viewers.js';
+
 export function resumePage() {
   return `
     <section class="page-hero container">
@@ -9,11 +14,16 @@ export function resumePage() {
         and professional interests.
       </p>
 
-      <a class="button-primary"
-         href="${import.meta.env.BASE_URL}documents/resume.pdf"
-         target="_blank">
-        View resume ↗
-      </a>
+      ${pdfViewer({
+        file: 'documents/resume.pdf',
+        title: 'My Resume',
+        height: '1000px',
+      })}
+
+      ${downloadButton({
+        file: 'documents/resume.pdf',
+        label: 'Download Resume (PDF)',
+      })}
     </section>
-  `
+  `;
 }
