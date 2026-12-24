@@ -30,7 +30,11 @@ export function createNavigation(activePage = 'home') {
       <nav class="navigation container">
 
         <a class="brand" href="${links.home}">
-          <span class="brand-mark">V.</span>
+          <img
+            class="brand-avatar"
+            src="${base}images/profile.jpg"
+            alt="Profile photo"
+          />
           <span class="brand-name">Kinson</span>
         </a>
 
